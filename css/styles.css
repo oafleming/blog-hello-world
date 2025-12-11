@@ -1,0 +1,66 @@
+#header {
+    text-align: center;
+    padding: 20px;
+    background-color: darkblue;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#footer {
+    text-align: center;
+    padding: 1px;
+    background-color: darkblue;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+body {
+    background-color: lightblue;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.5;
+}
+
+#e-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 400px;
+    background-color: darkblue;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+    font-size: 24px;
+    padding: 24px;
+    /* Adds space inside the card */
+    margin: 40px auto;
+    /* Adds space around the card and centers it horizontally */
+    border: 5px solid #ffffff;
+}
+
+#toggle-btn, #update-btn {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: darkblue;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    align-items: center;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+
